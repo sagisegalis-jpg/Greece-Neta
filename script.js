@@ -1,0 +1,2 @@
+const b=document.getElementById('menuBtn');const m=document.getElementById('menu');b.onclick=()=>m.classList.toggle('open');
+document.querySelectorAll('#menu a').forEach(a=>a.onclick=()=>m.classList.remove('open'));

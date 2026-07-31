@@ -1,0 +1,11 @@
+body{margin:0;font-family:Arial,sans-serif;background:#faf8f3;color:#222;line-height:1.8}
+.hero{height:100vh;background:#555 center/cover no-repeat;display:flex;align-items:center;justify-content:center}
+.overlay{text-align:center;color:#fff;background:rgba(0,0,0,.35);padding:2rem;width:100%}
+#menuBtn{position:fixed;top:16px;left:16px;border:none;border-radius:50%;width:48px;height:48px}
+#menu{position:fixed;top:0;left:-240px;width:220px;height:100%;background:#fff;padding:80px 20px;transition:.3s}
+#menu.open{left:0}
+#menu a{display:block;margin:14px 0;color:#333;text-decoration:none}
+main{max-width:760px;margin:auto;padding:24px}
+section{margin:70px 0}
+.photo{height:220px;background:#ddd;border-radius:18px;display:flex;align-items:center;justify-content:center}
+.btn{display:inline-block;margin-top:18px;padding:12px 22px;border:1px solid #b08d57;border-radius:999px;text-decoration:none;color:#222}
